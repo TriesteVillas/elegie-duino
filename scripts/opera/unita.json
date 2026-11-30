@@ -2,6 +2,8 @@
  "_fonte": "KB progetti/elegie-duino/RIPRESA.md §1 (17/10/2026): superfici commerciali dalle tavole del progettista (veranda compresa), prezzi IVA esclusa. Unità 4 e 5 vendute.",
  "posto_auto_extra_prezzo": 20000,
  "posti_auto_extra": 4,
+ "posti_assegnati": ["5"],
+ "_posti_assegnati": "Posti auto esterni già assegnati, secondo l'impresa (25/11/2026): sulla pianta del piano terra hanno il tratteggio e sotto la pianta la frase che lo dice. Gli stalli stanno in pianta_piani.json, terra.posti.",
  "unita": [
   {"n": "1", "piano": "terra", "tipo": "trilocale", "camere": 2, "bagni": 2, "commerciale": "97,24", "esterna": "280,02", "prezzo": 441000, "venduta": false, "parcheggio_giardino": true},
   {"n": "2", "piano": "terra", "tipo": "trilocale", "camere": 2, "bagni": 2, "commerciale": "97,44", "esterna": "51,65", "prezzo": 396000, "venduta": false},

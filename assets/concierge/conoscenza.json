@@ -288,7 +288,7 @@
   "a_eur_iva_esclusa": 441000,
   "risposta_breve": "Le case con giardino libere sono al piano terra: la 3 (bilocale, giardino di 47,48 m², € 288.000), la 2 (trilocale, giardino di 51,65 m², € 396.000), la 1 (trilocale, giardino di 280,02 m² con il posto auto dentro, € 441.000), IVA esclusa."
  },
- "posti_auto": "Uno esterno compreso in ogni casa (per la casa 1 è nel giardino). Altri 4 disponibili a € 20.000 ciascuno più IVA.",
+ "posti_auto": "Uno esterno compreso in ogni casa (per la casa 1 è nel giardino). Altri 4 disponibili a € 20.000 ciascuno più IVA. I posti esterni sono numerati sulla pianta del piano terra (sezione #case); già assegnato il n. 5.",
  "costi": {
   "prezzi": "Prezzi di listino IVA esclusa. Il listino può cambiare: il prezzo definitivo si fissa nella proposta d'acquisto.",
   "iva": "Si compra dall'impresa che costruisce: IVA al 4% se è la prima casa (requisiti verificati dal notaio, legati alla residenza in Italia), al 10% altrimenti.",

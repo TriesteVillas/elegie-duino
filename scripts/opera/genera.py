@@ -190,15 +190,29 @@ def pianta_piano_html(L, base, piano):
         xs = [x for x, _ in d['punti']]; ys = [y for _, y in d['punti']]
         cx_pc, cy_pc = (min(xs) + max(xs)) / 2 / W * 100, min(ys) / H * 100   # l'etichetta sta sopra la casa
         poligoni.append(f'<polygon class="{cls}" data-unita="{n}" data-cx="{cx_pc:.2f}" data-cy="{cy_pc:.2f}" points="{punti}" tabindex="0" role="button" aria-label="{e(etichetta_casa(L, u))}"/>')
-    return f'''<figure class="kp" data-piano="{piano}">
+    # I posti auto esterni già assegnati (unita.json → posti_assegnati, dall'impresa): tratteggiati sulla pianta, e
+    # detti in una frase sotto, nella lingua della pagina. Il numero resta leggibile sotto il tratteggio.
+    occupati = [p for p in U.get('posti_assegnati', []) if piano == 'terra']
+    trama, tratteggio, nota_posti = '', '', ''
+    if occupati:
+        st = P['posti']
+        trama = ('<pattern id="kp-tratteggio" patternUnits="userSpaceOnUse" width="18" height="18" patternTransform="rotate(45)">'
+                 '<line x1="0" y1="0" x2="0" y2="18" class="kp-posto__riga"/></pattern>')
+        tratteggio = ''.join(f'<rect class="kp-posto" data-posto="{p}" x="{st[p][0] + 5:.1f}" y="{st[p][1] + 5:.1f}" width="{st[p][2] - st[p][0] - 10:.1f}" height="{st[p][3] - st[p][1] - 10:.1f}" rx="6"/>' for p in occupati)
+        uno, piu, e_ = CA['posti_assegnati']
+        nn = occupati[0] if len(occupati) == 1 else ', '.join(occupati[:-1]) + e_ + occupati[-1]
+        nota_posti = f'<p class="nota kp__posti"><i class="kp__posti-segno" aria-hidden="true"></i>{e((uno if len(occupati) == 1 else piu).format(n=nn))}</p>'
+    figura = f'''<figure class="kp" data-piano="{piano}">
         {pic}
         <svg class="kp__sopra" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid meet">
-          <defs>{''.join(maschere)}</defs>
+          <defs>{''.join(maschere)}{trama}</defs>
+          {tratteggio}
           <rect class="kp__velo" width="{W}" height="{H}"/>
           {''.join(poligoni)}
         </svg>
         <div class="kp__info" aria-hidden="true" hidden></div>
       </figure>'''
+    return f'<div class="kp__blocco">{figura}{nota_posti}</div>' if nota_posti else figura
 
 def listino_html(L, piano):
     CA = L['case']

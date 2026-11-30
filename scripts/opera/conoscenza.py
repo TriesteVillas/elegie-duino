@@ -129,7 +129,8 @@ def main():
                 f"la {u['n']} ({u['tipo']}, giardino di {u['esterna']} m²{' con il posto auto dentro' if u.get('parcheggio_giardino') else ''}, € {u['prezzo']:,})".replace(',000', '.000')
                 for u in sorted(giardino, key=lambda u: u['prezzo'])) + ', IVA esclusa.',
         },
-        'posti_auto': f"Uno esterno compreso in ogni casa (per la casa 1 è nel giardino). Altri {U['posti_auto_extra']} disponibili a € {U['posto_auto_extra_prezzo']:,} ciascuno più IVA.".replace(',', '.'),
+        'posti_auto': f"Uno esterno compreso in ogni casa (per la casa 1 è nel giardino). Altri {U['posti_auto_extra']} disponibili a € {U['posto_auto_extra_prezzo']:,} ciascuno più IVA.".replace(',', '.')
+                      + (f" I posti esterni sono numerati sulla pianta del piano terra (sezione #case); già assegnat{'o il n.' if len(U.get('posti_assegnati', [])) == 1 else 'i i n.'} {', '.join(U['posti_assegnati'])}." if U.get('posti_assegnati') else ''),
         'costi': {
             'prezzi': 'Prezzi di listino IVA esclusa. Il listino può cambiare: il prezzo definitivo si fissa nella proposta d\'acquisto.',
             'iva': 'Si compra dall\'impresa che costruisce: IVA al 4% se è la prima casa (requisiti verificati dal notaio, legati alla residenza in Italia), al 10% altrimenti.',

@@ -2,6 +2,8 @@
  "_fonte": "Piante per piano ridisegnate dall'esecutivo dello Studio Architettura Soldano (bozza del 03/09/2026), coi colori delle piante per piano di giugno; poligoni delle case in pixel dell'immagine (2400×1714, 42,857 px/m). Nate dalla verifica dell'esecutivo del 18/10/2026: catena in KB protocols/assets/plastico-dalle-tavole/esecutivo/ (piante_piano.py).",
  "terra": {
   "img": "pianta-terra",
+  "_posti": "Stalli dei posti auto esterni [x0, y0, x1, y1] in pixel dell'immagine, dalle linee del disegno. Numerazione dell'impresa (30/11/2026): 2–5 nella fila a ovest, 6–11 in quella a est; le etichette 1 e 12 restano dove le ha messe il disegno (non misurate qui).",
+  "posti": {"2": [478.2, 331.2, 589.6, 547.3], "3": [589.6, 331.2, 701.0, 547.3], "4": [701.0, 331.2, 812.5, 547.3], "5": [812.5, 331.2, 919.6, 547.3], "6": [1133.9, 331.2, 1245.3, 547.3], "7": [1245.3, 331.2, 1356.7, 547.3], "8": [1356.7, 331.2, 1468.2, 547.3], "9": [1468.2, 331.2, 1579.6, 547.3], "10": [1579.6, 331.2, 1691.0, 547.3], "11": [1691.0, 331.2, 1802.5, 547.3]},
   "w": 2400,
   "h": 1714,
   "unita": {

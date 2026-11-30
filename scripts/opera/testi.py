@@ -134,6 +134,7 @@ IT = {
   'terra_sotto': 'con giardino · da {min}', 'primo_sotto': 'con veranda · da {min}', 'giardino': 'giardino {mq}',
   'veranda': 'veranda vetrata', 'posto_giardino': 'posto auto nel giardino', 'iva': '+ IVA',
   'pianta_alt': 'Pianta generale, {piano}: le case colorate una per una',
+  'posti_assegnati': ('Posti auto esterni: il n. {n}, tratteggiato, è già assegnato.', 'Posti auto esterni: i n. {n}, tratteggiati, sono già assegnati.', ' e '),
   'pianta_fonte': 'Piante ridisegnate dai disegni esecutivi dello Studio Architettura Soldano (settembre 2026); gli alberi sono indicativi.',
   'paga_t': 'Come si paga',
   'paga': [
@@ -438,6 +439,7 @@ EN = {
   'terra_sotto': 'with garden · from {min}', 'primo_sotto': 'with veranda · from {min}', 'giardino': 'garden {mq}',
   'veranda': 'glazed veranda', 'posto_giardino': 'parking in the garden', 'iva': '+ VAT',
   'pianta_alt': 'Site plan, {piano}: each home in its own colour',
+  'posti_assegnati': ('Outdoor parking: space no. {n}, hatched, is already assigned.', 'Outdoor parking: spaces nos. {n}, hatched, are already assigned.', ' and '),
   'pianta_fonte': 'Plans redrawn from the construction drawings of Studio Architettura Soldano (September 2026); the trees are indicative.', 'paga_t': 'How you pay',
   'paga': [
     ('10%', 'on reservation'),
@@ -741,6 +743,7 @@ DE = {
   'terra_sotto': 'mit Garten · ab {min}', 'primo_sotto': 'mit Veranda · ab {min}', 'giardino': 'Garten {mq}',
   'veranda': 'verglaste Veranda', 'posto_giardino': 'Stellplatz im Garten', 'iva': 'zzgl. MwSt.',
   'pianta_alt': 'Lageplan, {piano}: jede Wohnung in ihrer Farbe',
+  'posti_assegnati': ('Außenstellplätze: Nr. {n}, schraffiert, ist bereits vergeben.', 'Außenstellplätze: Nr. {n}, schraffiert, sind bereits vergeben.', ' und '),
   'pianta_fonte': 'Pläne nach den Ausführungsplänen des Studio Architettura Soldano (September 2026) neu gezeichnet; die Bäume sind nur zur Orientierung eingezeichnet.', 'paga_t': 'Wie Sie zahlen',
   'paga': [
     ('10 %', 'bei der Reservierung'),
@@ -1044,6 +1047,7 @@ SL = {
   'terra_sotto': 'z vrtom · od {min}', 'primo_sotto': 'z verando · od {min}', 'giardino': 'vrt {mq}',
   'veranda': 'zastekljena veranda', 'posto_giardino': 'parkirišče na vrtu', 'iva': '+ DDV',
   'pianta_alt': 'Splošni tloris, {piano}: vsako stanovanje v svoji barvi',
+  'posti_assegnati': ('Zunanja parkirna mesta: št. {n}, šrafirano, je že dodeljeno.', 'Zunanja parkirna mesta: št. {n}, šrafirana, so že dodeljena.', ' in '),
   'pianta_fonte': 'Tlorisi, na novo narisani po izvedbenih načrtih biroja Studio Architettura Soldano (september 2026); drevesa so okvirna.',
   'paga_t': 'Kako se plača',
   'paga': [
