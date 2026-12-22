@@ -43,7 +43,7 @@ IT = {
   'etichetta_foto': 'Foto da drone · 12.08.2026 · perimetro disegnato',
   'etichetta_foto_titolo': "Fotografia vera: l'unico segno aggiunto è il perimetro del lotto",
   'p1_kicker': 'Oggi · 12 agosto 2026', 'p1_titolo': 'Il terreno è quel vuoto fra le case.',
-  'p1_testo': "Una foto da drone: il Castello, il mare, il paese. L'unico segno aggiunto è il perimetro magenta del terreno di Elegie, in primo piano accanto alla strada.",
+  'p1_testo': "Una foto da drone: il Castello, il mare, il paese. In magenta il perimetro del terreno di Elegie, in primo piano accanto alla strada; una proprietà vicina è sfocata per riservatezza.",
   'p2_kicker': 'Domani · consegna prevista entro giugno 2028', 'p2_titolo': "Al suo posto, l'edificio.",
   'p2_testo': 'Lo abbiamo ricostruito in 3D dai disegni dello Studio Architettura Soldano, fino agli esecutivi di settembre: misure, finestre, verande, orientamento. Il paese intorno è quello vero, dai rilievi della Regione. Il modello è misurato, non generato.',
   'scorri': 'Scorri', 'p1_link': 'Il terreno oggi, in 3D',
@@ -205,7 +205,7 @@ IT = {
   'nuova': 'Nuova costruzione · Località Duino 69/A, Duino Aurisina (TS)',
   'cookie': 'Preferenze cookie',
   'trasparenza': [
-    "<b>Che cosa stai guardando.</b> La foto di apertura è vera, da drone, del 12 agosto 2026: l'unico segno aggiunto è il perimetro del lotto. Il modello 3D dell'edificio è ricostruito dalle tavole e dai disegni CAD dello Studio Architettura Soldano (gli esecutivi di settembre 2026), senza intelligenza artificiale: è un modello indicativo, bianco come un plastico (la facciata vera è grigio caldo scuro), non un elaborato di progetto; la posizione dei pannelli fotovoltaici è ricavata dai prospetti. Le immagini segnate «AI» sono generate o rielaborate con l'intelligenza artificiale.",
+    "<b>Che cosa stai guardando.</b> La foto di apertura è vera, da drone, del 12 agosto 2026: è aggiunto il perimetro del lotto, e una proprietà vicina è sfocata per riservatezza. Il modello 3D dell'edificio è ricostruito dalle tavole e dai disegni CAD dello Studio Architettura Soldano (gli esecutivi di settembre 2026), senza intelligenza artificiale: è un modello indicativo, bianco come un plastico (la facciata vera è grigio caldo scuro), non un elaborato di progetto; la posizione dei pannelli fotovoltaici è ricavata dai prospetti. Le immagini segnate «AI» sono generate o rielaborate con l'intelligenza artificiale.",
     '<b>Dati del paese.</b> Terreno: modello digitale LiDAR della Regione FVG, rilievi 2006–2009 (IODL 2.0). Ortofoto: Regione FVG, true ortofoto 2017–2020 con piccole integrazioni 2012 (CC BY 4.0). Edifici: © contributori OpenStreetMap (ODbL). Chiome degli alberi: Meta e World Resources Institute, High Resolution Canopy Height (CC BY 4.0). Tempi: OSRM su dati OpenStreetMap.',
   ],
   'legale': 'Vendite a cura di TriesteVillas srl · Via Milano 5, 34132 Trieste · C.F./P.IVA 01235580329 · REA TS 134793, CCIAA Venezia Giulia',
@@ -290,7 +290,7 @@ IT = {
   'nota': 'Si apre il visore di Matterport, un servizio esterno, che può usare i suoi cookie.',
   'apri': 'Apri il tour', 'nuova': 'Apri in una nuova finestra',
   'drone_kicker': 'Dal drone, dopo le demolizioni',
-  'drone_nota': 'Riprese dal drone del 2026, ritoccate solo in luce e nitidezza, senza intelligenza artificiale; le targhe sono sfocate. Tocca una foto per vederla grande.',
+  'drone_nota': 'Riprese dal drone del 2026, ritoccate solo in luce e nitidezza, senza intelligenza artificiale; le targhe e una proprietà vicina sono sfocate. Tocca una foto per vederla grande.',
   'drone_foto': [['Il paese e il lotto, da 180 metri', "Duino dall'alto: il lotto dopo le demolizioni in mezzo alle case del paese"], ["Il lotto dall'alto", 'Il lotto di Duino 69/A visto a picco dal drone, con la strada e i confini'], ['Il cantiere, da vicino', 'Il terreno dopo le demolizioni: terra, macerie e il prato col cedro'], ['Il prato e il cedro', 'Il prato del lotto col grande cedro, ripreso a pochi metri da terra']],
  },
  'concierge': {
@@ -348,7 +348,7 @@ EN = {
   'etichetta_foto': 'Drone photo · 12.08.2026 · outline drawn',
   'etichetta_foto_titolo': 'Real photograph: the only thing added is the outline of the plot',
   'p1_kicker': 'Today · 12 August 2026', 'p1_titolo': 'The plot is that gap between the houses.',
-  'p1_testo': 'A drone photograph: the Castle, the sea, the village. The only thing added is the magenta outline of the Elegie plot, in the foreground next to the road.',
+  'p1_testo': 'A drone photograph: the Castle, the sea, the village. The magenta outline is the Elegie plot, in the foreground next to the road; a neighbouring property is blurred for privacy.',
   'p2_kicker': 'Tomorrow · handover expected by June 2028', 'p2_titolo': 'In its place, the building.',
   'p2_testo': "We rebuilt it in 3D from the drawings of Studio Architettura Soldano, down to the September construction drawings: dimensions, windows, verandas, orientation. The village around it is the real one, from the Region's surveys. The model is measured, not generated.",
   'scorri': 'Scroll', 'p1_link': 'The plot today, in 3D',
@@ -509,7 +509,7 @@ EN = {
   'nuova': 'New build · Località Duino 69/A, Duino Aurisina (TS), Italy',
   'cookie': 'Cookie preferences',
   'trasparenza': [
-    '<b>What you are looking at.</b> The opening photo is real, taken by drone on 12 August 2026: the only thing added is the outline of the plot. The 3D model of the building is rebuilt from the drawings and CAD files of Studio Architettura Soldano (the construction drawings of September 2026), without artificial intelligence: it is an indicative model, white like an architect\'s maquette (the real façade is a dark warm grey), not a design document; the position of the solar panels is taken from the elevations. Images marked "AI" were generated or edited with artificial intelligence.',
+    '<b>What you are looking at.</b> The opening photo is real, taken by drone on 12 August 2026: the outline of the plot is added, and a neighbouring property is blurred for privacy. The 3D model of the building is rebuilt from the drawings and CAD files of Studio Architettura Soldano (the construction drawings of September 2026), without artificial intelligence: it is an indicative model, white like an architect\'s maquette (the real façade is a dark warm grey), not a design document; the position of the solar panels is taken from the elevations. Images marked "AI" were generated or edited with artificial intelligence.',
     '<b>Village data.</b> Terrain: LiDAR digital model of the FVG Region, 2006–2009 surveys (IODL 2.0). Orthophoto: FVG Region, 2017–2020 true orthophoto with small 2012 infills (CC BY 4.0). Buildings: © OpenStreetMap contributors (ODbL). Tree crowns: Meta and World Resources Institute, High Resolution Canopy Height (CC BY 4.0). Times: OSRM on OpenStreetMap data.',
   ],
   'legale': 'Sales by TriesteVillas srl · Via Milano 5, 34132 Trieste, Italy · VAT IT01235580329 · REA TS 134793, CCIAA Venezia Giulia',
@@ -593,7 +593,7 @@ EN = {
   'nota': 'This opens the Matterport viewer, an external service that may use its own cookies.',
   'apri': 'Open the tour', 'nuova': 'Open in a new window',
   'drone_kicker': 'From the drone, after the demolition',
-  'drone_nota': 'Drone shots taken in 2026, adjusted only for light and sharpness, without artificial intelligence; number plates are blurred. Tap a photo to see it full size.',
+  'drone_nota': 'Drone shots taken in 2026, adjusted only for light and sharpness, without artificial intelligence; number plates and a neighbouring property are blurred. Tap a photo to see it full size.',
   'drone_foto': [['The village and the plot, from 180 metres', 'Duino from above: the plot after the demolition among the houses of the village'], ['The plot from above', 'The plot at Duino 69/A seen straight down from the drone, with the road and its boundaries'], ['The building site, close up', 'The land after the demolition: earth, rubble and the lawn with the cedar'], ['The lawn and the cedar', 'The lawn of the plot with the large cedar, a few metres above the ground']],
  },
  'concierge': {
@@ -815,7 +815,7 @@ DE = {
   'nuova': 'Neubau · Località Duino 69/A, Duino Aurisina (TS), Italien',
   'cookie': 'Cookie-Einstellungen',
   'trasparenza': [
-    '<b>Was Sie sehen.</b> Das Eröffnungsfoto ist echt, mit der Drohne aufgenommen am 12. August 2026: hinzugefügt ist nur der Umriss des Grundstücks. Das 3D-Modell des Hauses ist aus den Plänen und CAD-Dateien des Studio Architettura Soldano (den Ausführungsplänen vom September 2026) nachgebaut, ohne künstliche Intelligenz: ein Modell zur Orientierung, weiß wie ein Architekturmodell (die echte Fassade ist ein dunkles warmes Grau), keine Planunterlage; die Lage der Solarmodule stammt aus den Ansichten. Die mit „KI“ markierten Bilder sind mit künstlicher Intelligenz erzeugt oder bearbeitet.',
+    '<b>Was Sie sehen.</b> Das Eröffnungsfoto ist echt, mit der Drohne aufgenommen am 12. August 2026: hinzugefügt ist der Umriss des Grundstücks, und ein Nachbargrundstück ist aus Gründen der Privatsphäre unkenntlich gemacht. Das 3D-Modell des Hauses ist aus den Plänen und CAD-Dateien des Studio Architettura Soldano (den Ausführungsplänen vom September 2026) nachgebaut, ohne künstliche Intelligenz: ein Modell zur Orientierung, weiß wie ein Architekturmodell (die echte Fassade ist ein dunkles warmes Grau), keine Planunterlage; die Lage der Solarmodule stammt aus den Ansichten. Die mit „KI“ markierten Bilder sind mit künstlicher Intelligenz erzeugt oder bearbeitet.',
     '<b>Daten zum Ort.</b> Gelände: digitales LiDAR-Modell der Region Friaul-Julisch Venetien, Befliegungen 2006–2009 (IODL 2.0). Orthofoto: Region FJV, True-Orthofoto 2017–2020 mit kleinen Ergänzungen von 2012 (CC BY 4.0). Gebäude: © OpenStreetMap-Mitwirkende (ODbL). Baumkronen: Meta und World Resources Institute, High Resolution Canopy Height (CC BY 4.0). Zeiten: OSRM auf Daten von OpenStreetMap.',
   ],
   'legale': 'Verkauf durch TriesteVillas srl · Via Milano 5, 34132 Triest, Italien · USt-IdNr. IT01235580329 · REA TS 134793, CCIAA Venezia Giulia',
@@ -897,7 +897,7 @@ DE = {
   'nota': 'Es öffnet sich der Viewer von Matterport, ein externer Dienst, der eigene Cookies verwenden kann.',
   'apri': 'Rundgang öffnen', 'nuova': 'In neuem Fenster öffnen',
   'drone_kicker': 'Von der Drohne, nach dem Abriss',
-  'drone_nota': 'Drohnenaufnahmen aus dem Jahr 2026, nur in Licht und Schärfe korrigiert, ohne künstliche Intelligenz; Kennzeichen sind unkenntlich gemacht. Tippen Sie auf ein Foto, um es groß zu sehen.',
+  'drone_nota': 'Drohnenaufnahmen aus dem Jahr 2026, nur in Licht und Schärfe korrigiert, ohne künstliche Intelligenz; Kennzeichen und ein Nachbargrundstück sind unkenntlich gemacht. Tippen Sie auf ein Foto, um es groß zu sehen.',
   'drone_foto': [['Der Ort und das Grundstück, aus 180 Metern', 'Duino von oben: das Grundstück nach dem Abriss zwischen den Häusern des Ortes'], ['Das Grundstück von oben', 'Das Grundstück Duino 69/A senkrecht von der Drohne aus, mit Straße und Grenzen'], ['Die Baustelle, aus der Nähe', 'Das Gelände nach dem Abriss: Erde, Schutt und die Wiese mit der Zeder'], ['Die Wiese und die Zeder', 'Die Wiese des Grundstücks mit der großen Zeder, wenige Meter über dem Boden']],
  },
  'concierge': {
@@ -1111,7 +1111,7 @@ SL = {
   'nuova': 'Novogradnja · Località Duino 69/A, Devin - Nabrežina (TS), Italija',
   'cookie': 'Nastavitve piškotkov',
   'trasparenza': [
-    '<b>Kaj gledate.</b> Uvodna fotografija je resnična, posneta z dronom 12. avgusta 2026: dodan je le obris zemljišča. 3D-model stavbe je obnovljen iz načrtov in datotek CAD biroja Studio Architettura Soldano (izvedbenih načrtov iz septembra 2026), brez umetne inteligence: je okvirni model, bel kot arhitekturna maketa (resnična fasada je temno toplo siva), in ni projektna dokumentacija; položaj sončnih panelov je povzet po fasadah. Slike z oznako »UI« so ustvarjene ali obdelane z umetno inteligenco.',
+    '<b>Kaj gledate.</b> Uvodna fotografija je resnična, posneta z dronom 12. avgusta 2026: dodan je obris zemljišča, sosednja nepremičnina pa je zaradi zasebnosti zabrisana. 3D-model stavbe je obnovljen iz načrtov in datotek CAD biroja Studio Architettura Soldano (izvedbenih načrtov iz septembra 2026), brez umetne inteligence: je okvirni model, bel kot arhitekturna maketa (resnična fasada je temno toplo siva), in ni projektna dokumentacija; položaj sončnih panelov je povzet po fasadah. Slike z oznako »UI« so ustvarjene ali obdelane z umetno inteligenco.',
     '<b>Podatki o vasi.</b> Teren: digitalni model LiDAR Dežele FJK, posnetki 2006–2009 (IODL 2.0). Ortofoto: Dežela FJK, prava ortofoto 2017–2020 z manjšimi dopolnitvami iz 2012 (CC BY 4.0). Stavbe: © avtorji OpenStreetMap (ODbL). Krošnje: Meta in World Resources Institute, High Resolution Canopy Height (CC BY 4.0). Časi: OSRM na podatkih OpenStreetMap.',
   ],
   'legale': 'Prodaja TriesteVillas srl · Via Milano 5, 34132 Trst, Italija · ID za DDV IT01235580329 · REA TS 134793, CCIAA Venezia Giulia',
@@ -1194,7 +1194,7 @@ SL = {
   'nota': 'Odpre se pregledovalnik Matterport, zunanja storitev, ki lahko uporablja svoje piškotke.',
   'apri': 'Odpri ogled', 'nuova': 'Odpri v novem oknu',
   'drone_kicker': 'Z drona, po rušitvi',
-  'drone_nota': 'Posnetki z drona iz leta 2026, popravljeni samo v svetlobi in ostrini, brez umetne inteligence; registrske tablice so zabrisane. Tapnite fotografijo, da jo vidite v polni velikosti.',
+  'drone_nota': 'Posnetki z drona iz leta 2026, popravljeni samo v svetlobi in ostrini, brez umetne inteligence; registrske tablice in sosednja nepremičnina so zabrisane. Tapnite fotografijo, da jo vidite v polni velikosti.',
   'drone_foto': [['Vas in parcela, s 180 metrov', 'Devin od zgoraj: parcela po rušitvi med hišami vasi'], ['Parcela od zgoraj', 'Parcela Devin 69/A navpično z drona, s cesto in mejami'], ['Gradbišče od blizu', 'Zemljišče po rušitvi: zemlja, ruševine in trata s cedro'], ['Trata in cedra', 'Trata na parceli z veliko cedro, nekaj metrov nad tlemi']],
  },
  'concierge': {
