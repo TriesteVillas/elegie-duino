@@ -46,7 +46,7 @@ IT = {
   'p1_testo': "Una foto da drone: il Castello, il mare, il paese. In magenta il perimetro del terreno di Elegie, in primo piano accanto alla strada; una proprietà vicina è sfocata per riservatezza.",
   'p2_kicker': 'Domani · consegna prevista entro giugno 2028', 'p2_titolo': "Al suo posto, l'edificio.",
   'p2_testo': 'Lo abbiamo ricostruito in 3D dai disegni dello Studio Architettura Soldano, fino agli esecutivi di settembre: misure, finestre, verande, orientamento. Il paese intorno è quello vero, dai rilievi della Regione. Il modello è misurato, non generato.',
-  'scorri': 'Scorri', 'p1_link': 'Il terreno oggi, in 3D',
+  'scorri': 'Scorri', 'p1_link': "Il terreno oggi, dall'alto",
   'novita': ('9 novembre 2026', 'Il permesso di costruire è arrivato'),
  },
  'luogo': {
@@ -76,7 +76,7 @@ IT = {
     'Classe energetica A NZEB di progetto',
     'Porta blindata in classe 3 o superiore, videocitofono, predisposizioni per allarme e domotica',
   ],
-  'brochure': 'Il capitolato completo, nella brochure', 'tour': 'Il terreno oggi, in 3D',
+  'brochure': 'Il capitolato completo, nella brochure', 'tour': "Il terreno oggi, dall'alto",
  },
  'tempi': {
   'kicker': 'I tempi', 'titolo': 'Consegna prevista <em>entro giugno 2028.</em>',
@@ -86,7 +86,7 @@ IT = {
   'tappe': {
    'paesaggistica': ('Aprile 2026', 'Autorizzazione paesaggistica', 'Rilasciata il 17 aprile 2026.'),
    'vendita': ('Giugno 2026', 'Si aprono le vendite', 'Già vendute: {v} su 8.'),
-   'demolizione': ('Agosto 2026', 'Demolita la villa che c’era', 'Il terreno è libero: lo mostrano la foto da drone del 12 agosto e il tour 3D del 15 settembre.'),
+   'demolizione': ('Agosto 2026', 'Demolita la villa che c’era', 'Il terreno è libero: lo mostra la foto da drone del 12 agosto.'),
    'esecutivi': ('Settembre 2026', 'I disegni esecutivi', 'Quelli dello Studio Architettura Soldano del 3 settembre: il modello 3D di questo sito è ricostruito da questi.'),
    'permesso': ('Novembre 2026', 'Permesso di costruire', "Rilasciato dal Comune di Duino Aurisina: l'impresa ce l'ha consegnato il 9 novembre 2026."),
    'inizio': ('Novembre 2026', 'Inizio dei lavori', "Con il permesso in mano, l'inizio della costruzione è previsto entro novembre."),
@@ -285,7 +285,7 @@ IT = {
   'togli': 'Togli', 'chiudi': 'Chiudi',
  },
  'tour': {
-  'titolo': 'Il terreno oggi, in 3D',
+  'titolo': "Il terreno oggi, dall'alto",
   'sotto': 'Scansione Matterport del 15 settembre 2026, dopo la demolizione.',
   'nota': 'Si apre il visore di Matterport, un servizio esterno, che può usare i suoi cookie.',
   'apri': 'Apri il tour', 'nuova': 'Apri in una nuova finestra',
@@ -351,7 +351,7 @@ EN = {
   'p1_testo': 'A drone photograph: the Castle, the sea, the village. The magenta outline is the Elegie plot, in the foreground next to the road; a neighbouring property is blurred for privacy.',
   'p2_kicker': 'Tomorrow · handover expected by June 2028', 'p2_titolo': 'In its place, the building.',
   'p2_testo': "We rebuilt it in 3D from the drawings of Studio Architettura Soldano, down to the September construction drawings: dimensions, windows, verandas, orientation. The village around it is the real one, from the Region's surveys. The model is measured, not generated.",
-  'scorri': 'Scroll', 'p1_link': 'The plot today, in 3D',
+  'scorri': 'Scroll', 'p1_link': 'The plot today, from above',
   'novita': ('9 November 2026', 'The building permit has arrived'),
  },
  'luogo': {
@@ -381,7 +381,7 @@ EN = {
     'Energy class A NZEB by design',
     'Security front door (burglar-resistance class 3 or higher), video intercom, provision for an alarm system and home automation',
   ],
-  'brochure': 'The full specification, in the brochure', 'tour': 'The plot today, in 3D',
+  'brochure': 'The full specification, in the brochure', 'tour': 'The plot today, from above',
  },
  'tempi': {
   'kicker': 'Timeline', 'titolo': 'Handover expected <em>by June 2028.</em>',
@@ -391,7 +391,7 @@ EN = {
   'tappe': {
    'paesaggistica': ('April 2026', 'Landscape authorisation', 'Granted on 17 April 2026.'),
    'vendita': ('June 2026', 'Sales open', 'Already sold: {v} of 8.'),
-   'demolizione': ('August 2026', 'The old villa demolished', 'The plot is clear: see the drone photo of 12 August and the 3D tour of 15 September.'),
+   'demolizione': ('August 2026', 'The old villa demolished', 'The plot is clear: see the drone photo of 12 August.'),
    'esecutivi': ('September 2026', 'Construction drawings', "Studio Architettura Soldano's drawings of 3 September: the 3D model on this site is rebuilt from them."),
    'permesso': ('November 2026', 'Building permit', 'Issued by the Municipality of Duino Aurisina: the builder handed it to us on 9 November 2026.'),
    'inizio': ('November 2026', 'Start of works', 'With the permit in hand, construction is expected to start in November.'),
@@ -588,7 +588,7 @@ EN = {
   'togli': 'Remove', 'chiudi': 'Close',
  },
  'tour': {
-  'titolo': 'The plot today, in 3D',
+  'titolo': 'The plot today, from above',
   'sotto': 'Matterport scan of 15 September 2026, after the demolition.',
   'nota': 'This opens the Matterport viewer, an external service that may use its own cookies.',
   'apri': 'Open the tour', 'nuova': 'Open in a new window',
@@ -655,7 +655,7 @@ DE = {
   'p1_testo': 'Ein Drohnenfoto: die Burg, das Meer, der Ort. Hinzugefügt ist nur der magentafarbene Umriss des Grundstücks von Elegie, vorn an der Straße.',
   'p2_kicker': 'Morgen · Übergabe voraussichtlich bis Juni 2028', 'p2_titolo': 'An seiner Stelle: das Haus.',
   'p2_testo': 'Wir haben es aus den Plänen des Studio Architettura Soldano in 3D nachgebaut, bis zu den Ausführungsplänen vom September: Maße, Fenster, Veranden, Ausrichtung. Der Ort ringsum ist der echte, aus den Vermessungsdaten der Region. Das Modell ist vermessen, nicht generiert.',
-  'scorri': 'Scrollen', 'p1_link': 'Das Grundstück heute, in 3D',
+  'scorri': 'Scrollen', 'p1_link': 'Das Grundstück heute, von oben',
   'novita': ('9. November 2026', 'Die Baugenehmigung ist da'),
  },
  'luogo': {
@@ -685,7 +685,7 @@ DE = {
     'Energieklasse A NZEB laut Planung',
     'Sicherheitstür (Widerstandsklasse 3 oder höher), Videosprechanlage, Vorbereitung für Alarmanlage und Hausautomation',
   ],
-  'brochure': 'Die vollständige Baubeschreibung, in der Broschüre', 'tour': 'Das Grundstück heute, in 3D',
+  'brochure': 'Die vollständige Baubeschreibung, in der Broschüre', 'tour': 'Das Grundstück heute, von oben',
  },
  'tempi': {
   'kicker': 'Zeitplan', 'titolo': 'Übergabe voraussichtlich <em>bis Juni 2028.</em>',
@@ -695,7 +695,7 @@ DE = {
   'tappe': {
    'paesaggistica': ('April 2026', 'Landschaftsschutzrechtliche Genehmigung', 'Erteilt am 17. April 2026.'),
    'vendita': ('Juni 2026', 'Verkaufsstart', 'Bereits verkauft: {v} von 8.'),
-   'demolizione': ('August 2026', 'Die alte Villa abgerissen', 'Das Grundstück ist frei: zu sehen auf dem Drohnenfoto vom 12. August und im 3D-Rundgang vom 15. September.'),
+   'demolizione': ('August 2026', 'Die alte Villa abgerissen', 'Das Grundstück ist frei: zu sehen auf dem Drohnenfoto vom 12. August.'),
    'esecutivi': ('September 2026', 'Die Ausführungspläne', 'Die Pläne des Studio Architettura Soldano vom 3. September: Das 3D-Modell dieser Seite ist auf ihrer Grundlage rekonstruiert.'),
    'permesso': ('November 2026', 'Baugenehmigung', 'Erteilt von der Gemeinde Duino Aurisina: Der Bauträger hat sie uns am 9. November 2026 übergeben.'),
    'inizio': ('November 2026', 'Baubeginn', 'Mit der Genehmigung in der Hand ist der Baubeginn im November vorgesehen.'),
@@ -893,7 +893,7 @@ DE = {
   'togli': 'Entfernen', 'chiudi': 'Schließen',
  },
  'tour': {
-  'titolo': 'Das Grundstück heute, in 3D', 'sotto': 'Matterport-Scan vom 15. September 2026, nach dem Abriss.',
+  'titolo': 'Das Grundstück heute, von oben', 'sotto': 'Matterport-Scan vom 15. September 2026, nach dem Abriss.',
   'nota': 'Es öffnet sich der Viewer von Matterport, ein externer Dienst, der eigene Cookies verwenden kann.',
   'apri': 'Rundgang öffnen', 'nuova': 'In neuem Fenster öffnen',
   'drone_kicker': 'Von der Drohne, nach dem Abriss',
@@ -959,7 +959,7 @@ SL = {
   'p1_testo': 'Fotografija z drona: grad, morje, vas. Dodan je le obris zemljišča Elegie v magenti, v ospredju ob cesti.',
   'p2_kicker': 'Jutri · predaja predvidoma do junija 2028', 'p2_titolo': 'Na njegovem mestu stavba.',
   'p2_testo': 'Stavbo smo v 3D obnovili iz načrtov biroja Studio Architettura Soldano, vse do izvedbenih načrtov iz septembra: mere, okna, verande, orientacija. Vas okoli nje je resnična, iz meritev Dežele. Model je izmerjen, ne generiran.',
-  'scorri': 'Pomaknite', 'p1_link': 'Zemljišče danes, v 3D',
+  'scorri': 'Pomaknite', 'p1_link': 'Zemljišče danes, od zgoraj',
   'novita': ('9. november 2026', 'Gradbeno dovoljenje je prispelo'),
  },
  'luogo': {
@@ -989,7 +989,7 @@ SL = {
     'Energijski razred A NZEB po projektu',
     'Protivlomna vrata (razred 3 ali višji), videodomofon, priprava za alarm in pametni dom',
   ],
-  'brochure': 'Celoten tehnični opis v brošuri', 'tour': 'Zemljišče danes, v 3D',
+  'brochure': 'Celoten tehnični opis v brošuri', 'tour': 'Zemljišče danes, od zgoraj',
  },
  'tempi': {
   'kicker': 'Časovnica', 'titolo': 'Predaja predvidoma <em>do junija 2028.</em>',
@@ -999,7 +999,7 @@ SL = {
   'tappe': {
    'paesaggistica': ('April 2026', 'Krajinsko dovoljenje', 'Izdano 17. aprila 2026.'),
    'vendita': ('Junij 2026', 'Začetek prodaje', 'Že prodano: {v} od 8.'),
-   'demolizione': ('Avgust 2026', 'Porušena stara vila', 'Zemljišče je prosto: to kažeta fotografija z drona z 12. avgusta in 3D-ogled s 15. septembra.'),
+   'demolizione': ('Avgust 2026', 'Porušena stara vila', 'Zemljišče je prosto: to kaže fotografija z drona z 12. avgusta.'),
    'esecutivi': ('September 2026', 'Izvedbeni načrti', 'Načrti Studia Architettura Soldano s 3. septembra: 3D-model na tej strani je narejen po njih.'),
    'permesso': ('November 2026', 'Gradbeno dovoljenje', 'Izdala ga je Občina Devin Nabrežina: investitor nam ga je predal 9. novembra 2026.'),
    'inizio': ('November 2026', 'Začetek del', 'Z dovoljenjem v rokah je začetek gradnje predviden v novembru.'),
@@ -1190,7 +1190,7 @@ SL = {
   'togli': 'Odstrani', 'chiudi': 'Zapri',
  },
  'tour': {
-  'titolo': 'Zemljišče danes, v 3D', 'sotto': 'Posnetek Matterport, 15. september 2026, po rušenju.',
+  'titolo': 'Zemljišče danes, od zgoraj', 'sotto': 'Posnetek Matterport, 15. september 2026, po rušenju.',
   'nota': 'Odpre se pregledovalnik Matterport, zunanja storitev, ki lahko uporablja svoje piškotke.',
   'apri': 'Odpri ogled', 'nuova': 'Odpri v novem oknu',
   'drone_kicker': 'Z drona, po rušitvi',

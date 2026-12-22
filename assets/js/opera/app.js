@@ -669,7 +669,7 @@ function svuotaTour() {
   const t = $('#tour-tela'); const f = t && t.querySelector('iframe');
   if (f) { f.remove(); t.querySelector('.tour__invito').hidden = false; }
 }
-$$('[data-apri-tour]').forEach((b) => b.addEventListener('click', () => apriModale('tour', b, '[data-carica-tour]')));
+$$('[data-apri-tour]').forEach((b) => b.addEventListener('click', () => apriModale('tour', b)));
 $('[data-carica-tour]')?.addEventListener('click', () => {
   const t = $('#tour-tela'); if (!t || t.querySelector('iframe')) return;
   const f = document.createElement('iframe');

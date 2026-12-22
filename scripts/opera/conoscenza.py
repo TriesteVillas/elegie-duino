@@ -161,8 +161,7 @@ def main():
         'dintorni': 'Sotto il paese la Riserva naturale delle Falesie di Duino (107 ettari, dal 1996), l\'unica falesia alta della costa adriatica settentrionale italiana; il Sentiero Rilke la percorre per circa 1,7 km fino alla baia di Sistiana. Più a est l\'Area marina protetta di Miramare.',
         'il_nome': 'Rainer Maria Rilke, ospite della principessa Marie von Thurn und Taxis nel Castello di Duino, nel gennaio 1912 vi cominciò le «Elegie duinesi» (finite nel 1922 in Svizzera, pubblicate nel 1923). Il racconto della mattina di bora in cui gli venne il primo verso è nei ricordi della Principessa.',
         'il_terreno_oggi': {
-            'tour_3d': 'https://my.matterport.com/show/?m=AQp72tPqpWV',
-            'che_cosa': 'Scansione Matterport del terreno dopo la demolizione, del 15 settembre 2026. Sul sito c\'è anche la foto da drone del 12 agosto 2026.',
+            'che_cosa': 'Il terreno è libero dopo la demolizione di agosto 2026. Sul sito ci sono le foto dal drone del 2026, con una proprietà vicina oscurata per riservatezza. Il tour 3D del terreno non è più pubblico.',
         },
         'chi': {
             'sviluppo_e_costruzione': 'Ennio Riccesi Holding (come scritto sul sito, sezione «Chi lo fa»).',

@@ -31,7 +31,9 @@ C = json.load(open(os.path.join(ROOT, 'scripts/opera/cantiere.json')))   # il cr
 e = html.escape
 LINGUE = ['it', 'en', 'de', 'sl']
 CONCIERGE = 'https://tsv-pg.vercel.app/api/web/ed-chat'   # CRM, lib/ed-chat.ts (porta pubblica, CORS)
-TOUR_TERRENO = 'https://my.matterport.com/show/?m=AQp72tPqpWV'
+# Dal 22/12/2026 il tour è PRIVATO e fuori dal sito: riprende la proprietà vicina, che ha chiesto di non comparire.
+# Si rimette (l'indirizzo qui) solo dopo aver sfocato quella proprietà nell'editor di Matterport.
+TOUR_TERRENO = ''
 TELEFONO = '+393318940822'
 IMPOSTE = 600
 # Il cantiere mese per mese (06/11/2026): un passo per ogni tappa del cronoprogramma che si vede nel modello. Quante
@@ -283,7 +285,7 @@ def costruzione_html(L, k_costr):
         if i == len(CO['passi']):
             coda = (f'<div class="dentro"><p class="dentro__t">{e(CO["dentro_t"])}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in CO["dentro"])}</ul>'
                     f'<p class="dentro__azioni"><button type="button" class="btn btn--chiaro btn--piccolo" data-apri-brochure>{e(CO["brochure"])}</button>'
-                    f'<button type="button" class="vai vai--chiaro" data-apri-tour>{ICON["cubo"]} {e(CO["tour"])}</button></p></div>')
+                    f'<button type="button" class="vai vai--chiaro" data-apri-tour>{e(CO["tour"])}</button></p></div>')
         st = stato_di.get(i - 1, 'previsto')
         out.append(f'''<div class="palco__passo palco__passo--strato{lato}" id="cantiere-{i - 1}" data-stato="costruzione:{p3['fase']}" data-passo="{i - 1}"{sole_del_mese(i - 1)}>
     <div class="carta3d{' carta3d--larga' if i in (1, len(CO['passi'])) else ''} rivela">{testa}<div class="kicker"><i>{i}</i>{e(quando)}<span class="chip-stato chip-stato--{st}">{e(L['tempi']['stati'][st])}</span></div><h3 class="h3">{e(titolo)}</h3><p>{e(testo)}</p>{coda}</div>
@@ -595,7 +597,7 @@ def pagina(L):
       </div>
     </div>
     <div class="apertura__passi" aria-live="polite">
-      <div class="passo-apertura"><p class="kicker">{e(A['p1_kicker'])}</p><h2 class="h3">{e(A['p1_titolo'])}</h2><p>{e(A['p1_testo'])}</p><p><button type="button" class="vai vai--chiaro" data-apri-tour>{ICON['cubo']} {e(A['p1_link'])}</button></p></div>
+      <div class="passo-apertura"><p class="kicker">{e(A['p1_kicker'])}</p><h2 class="h3">{e(A['p1_titolo'])}</h2><p>{e(A['p1_testo'])}</p><p><button type="button" class="vai vai--chiaro" data-apri-tour>{e(A['p1_link'])}</button></p></div>
       <div class="passo-apertura"><p class="kicker">{e(A['p2_kicker'])}</p><h2 class="h3">{e(A['p2_titolo'])}</h2><p>{e(A['p2_testo'])}</p></div>
     </div>
     <div class="scorri" aria-hidden="true">{e(A['scorri'])}</div>
@@ -718,11 +720,8 @@ def pagina(L):
 <div class="modale modale--tour" id="tour" role="dialog" aria-modal="true" aria-labelledby="tour-t">
   <div class="modale__pannello">
     <button type="button" class="modale__chiudi" data-chiudi-modale aria-label="{e(L['chiudi'])}">{ICON['x']}</button>
-    <p class="kicker" style="color:var(--legno)">Matterport · 15.09.2026</p>
     <h2 class="h3" id="tour-t">{e(TO['titolo'])}</h2>
-    <p class="nota">{e(TO['sotto'])}</p>
     {fila_drone}
-    <div class="tour__tela" id="tour-tela"><div class="tour__invito"><p>{e(TO['nota'])}</p><button type="button" class="btn btn--scuro" data-carica-tour>{ICON['cubo']} {e(TO['apri'])}</button><a class="vai" href="{TOUR_TERRENO}" target="_blank" rel="noopener">{e(TO['nuova'])} ↗</a></div></div>
   </div>
 </div>
 
@@ -794,7 +793,7 @@ def pagina(L):
 </footer>
 
 <script type="application/json" id="dati">{json.dumps(dati, ensure_ascii=False, separators=(',', ':'))}</script>
-<script type="module" src="{base}js/opera/app.js?v=inf1-20261125"></script>
+<script type="module" src="{base}js/opera/app.js?v=terreno-20261222"></script>
 <script type="module" src="{base}js/opera/concierge.js"></script>
 <script src="{base}js/opera/chiusura.js" defer></script>
 <script src="{base}js/consenso.js" data-ga="G-YL07ZJ3PVX"></script>
