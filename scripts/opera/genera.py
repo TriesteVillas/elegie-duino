@@ -35,7 +35,7 @@ CONCIERGE = 'https://tsv-pg.vercel.app/api/web/ed-chat'   # CRM, lib/ed-chat.ts 
 # Si rimette (l'indirizzo qui) solo dopo aver sfocato quella proprietà nell'editor di Matterport.
 TOUR_TERRENO = ''
 TELEFONO = '+393318940822'
-IMPOSTE = 600
+IMPOSTE = 795  # 200 x 3 + bollo 125 + voltura tavolare 70 (KB costo-notaio, par. 11.1)
 # Il cantiere mese per mese (06/11/2026): un passo per ogni tappa del cronoprogramma che si vede nel modello. Quante
 # fasi del modello 3D (scena.js, FASI) sono montate a ogni passo sta in cantiere.json (passi3d); il sole è quello del
 # mese della tappa.
@@ -793,7 +793,7 @@ def pagina(L):
 </footer>
 
 <script type="application/json" id="dati">{json.dumps(dati, ensure_ascii=False, separators=(',', ':'))}</script>
-<script type="module" src="{base}js/opera/app.js?v=terreno-20261222"></script>
+<script type="module" src="{base}js/opera/app.js?v=imposte-20261223"></script>
 <script type="module" src="{base}js/opera/concierge.js"></script>
 <script src="{base}js/opera/chiusura.js" defer></script>
 <script src="{base}js/consenso.js" data-ga="G-YL07ZJ3PVX"></script>

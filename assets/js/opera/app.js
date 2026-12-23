@@ -431,7 +431,7 @@ const contoScheda = {
   disegna() {
     const u = UNITA[this.unita]; if (!u || u.venduta) return;
     const p = this.prima ? 4 : 10;
-    const iva = u.prezzo * p / 100, imposte = 600;
+    const iva = u.prezzo * p / 100, imposte = 795;
     $('#sc-prezzo').textContent = euro(u.prezzo);
     $('#sc-iva-et').textContent = `${D.scheda.r_iva} ${p}%`;
     $('#sc-iva').textContent = euro(iva);

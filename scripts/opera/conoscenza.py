@@ -20,7 +20,7 @@ C = json.load(open(os.path.join(ROOT, 'scripts/opera/cantiere.json')))   # il cr
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from testi import IT  # noqa: E402  — le parole del cronoprogramma sono quelle della pagina italiana
 
-IMPOSTE_FISSE = 600  # registro, ipotecaria e catastale: 200 € ciascuna (vendita da impresa soggetta a IVA)
+IMPOSTE_FISSE = 795  # registro, ipotecaria e catastale 200 € ciascuna, bollo 125, voltura 70 (Libro fondiario)
 
 
 def ore(minuti):
@@ -134,7 +134,7 @@ def main():
         'costi': {
             'prezzi': 'Prezzi di listino IVA esclusa. Il listino può cambiare: il prezzo definitivo si fissa nella proposta d\'acquisto.',
             'iva': 'Si compra dall\'impresa che costruisce: IVA al 4% se è la prima casa (requisiti verificati dal notaio, legati alla residenza in Italia), al 10% altrimenti.',
-            'imposte_fisse': 'Imposte di registro, ipotecaria e catastale: 200 € ciascuna, 600 € in tutto.',
+            'imposte_fisse': 'Imposte di registro, ipotecaria e catastale: 200 € ciascuna, più bollo 125 € e voltura 70 €: 795 € in tutto.',
             'esclusi': 'Fuori dal conto: onorario del notaio, eventuale mutuo.',
         },
         'pagamenti': {

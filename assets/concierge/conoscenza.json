@@ -52,8 +52,8 @@
    "posto_auto": "nel giardino privato, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 441000,
-   "totale_prima_casa_eur": 459240,
-   "totale_seconda_casa_eur": 485700,
+   "totale_prima_casa_eur": 459435,
+   "totale_seconda_casa_eur": 485895,
    "pagamenti_eur": {
     "prenotazione_10": 44100,
     "preliminare_20": 88200,
@@ -88,8 +88,8 @@
    "posto_auto": "uno esterno, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 396000,
-   "totale_prima_casa_eur": 412440,
-   "totale_seconda_casa_eur": 436200,
+   "totale_prima_casa_eur": 412635,
+   "totale_seconda_casa_eur": 436395,
    "pagamenti_eur": {
     "prenotazione_10": 39600,
     "preliminare_20": 79200,
@@ -124,8 +124,8 @@
    "posto_auto": "uno esterno, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 288000,
-   "totale_prima_casa_eur": 300120,
-   "totale_seconda_casa_eur": 317400,
+   "totale_prima_casa_eur": 300315,
+   "totale_seconda_casa_eur": 317595,
    "pagamenti_eur": {
     "prenotazione_10": 28800,
     "preliminare_20": 57600,
@@ -184,8 +184,8 @@
    "posto_auto": "uno esterno, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 351000,
-   "totale_prima_casa_eur": 365640,
-   "totale_seconda_casa_eur": 386700,
+   "totale_prima_casa_eur": 365835,
+   "totale_seconda_casa_eur": 386895,
    "pagamenti_eur": {
     "prenotazione_10": 35100,
     "preliminare_20": 70200,
@@ -220,8 +220,8 @@
    "posto_auto": "uno esterno, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 261000,
-   "totale_prima_casa_eur": 272040,
-   "totale_seconda_casa_eur": 287700,
+   "totale_prima_casa_eur": 272235,
+   "totale_seconda_casa_eur": 287895,
    "pagamenti_eur": {
     "prenotazione_10": 26100,
     "preliminare_20": 52200,
@@ -256,8 +256,8 @@
    "posto_auto": "uno esterno, compreso",
    "stato": "disponibile",
    "prezzo_iva_esclusa_eur": 396000,
-   "totale_prima_casa_eur": 412440,
-   "totale_seconda_casa_eur": 436200,
+   "totale_prima_casa_eur": 412635,
+   "totale_seconda_casa_eur": 436395,
    "pagamenti_eur": {
     "prenotazione_10": 39600,
     "preliminare_20": 79200,
@@ -292,7 +292,7 @@
  "costi": {
   "prezzi": "Prezzi di listino IVA esclusa. Il listino può cambiare: il prezzo definitivo si fissa nella proposta d'acquisto.",
   "iva": "Si compra dall'impresa che costruisce: IVA al 4% se è la prima casa (requisiti verificati dal notaio, legati alla residenza in Italia), al 10% altrimenti.",
-  "imposte_fisse": "Imposte di registro, ipotecaria e catastale: 200 € ciascuna, 600 € in tutto.",
+  "imposte_fisse": "Imposte di registro, ipotecaria e catastale: 200 € ciascuna, più bollo 125 € e voltura 70 €: 795 € in tutto.",
   "esclusi": "Fuori dal conto: onorario del notaio, eventuale mutuo."
  },
  "pagamenti": {
